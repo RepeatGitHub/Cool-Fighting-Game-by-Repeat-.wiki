@@ -12,3 +12,4 @@ You can look throughout the wiki as to how to do different things, but in genera
 If you're looking to see your change in-game, you can make it happen with a Pull Request (if I approve of it, of course). You can just look up how to do that, I won't explain it here.
 
 Important starting links:
+[Modifying character graphics (read this first)](https://github.com/RepeatGitHub/Cool-Fighting-Game-by-Repeat-/wiki/Modifying-character-graphics)
