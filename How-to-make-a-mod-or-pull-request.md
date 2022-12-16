@@ -15,3 +15,4 @@ If you're looking to see your change in-game, you can make it happen with a Pull
 ### Important starting links:
 - [Modifying character graphics (read this first)](https://github.com/RepeatGitHub/Cool-Fighting-Game-by-Repeat-/wiki/Modifying-character-graphics)
 - [Modifying menus/Adding menus](https://github.com/RepeatGitHub/Cool-Fighting-Game-by-Repeat-/wiki/Modifying-menus-and-Adding-menus)
+- [Modifying character attributes](https://github.com/RepeatGitHub/Cool-Fighting-Game-by-Repeat-/wiki/How-to-modify-character-attributes)
