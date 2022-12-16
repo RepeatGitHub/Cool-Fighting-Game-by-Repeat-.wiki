@@ -1,4 +1,4 @@
-### Step 1: Navigate to script.js
+### Step 1: Navigate to your fork's script.js file.
 Self-explanatory.
 ### Step 2: Find the characterData variable.
 As of writing this, it's in the first 100 lines of script.js, but it could change, who knows. Regardless, this is where certain attributes of characters are, and there's some fun ones to play around with in there. (Also, each {} corresponds to each character. Don't worry, unless I'm an idiot, if you add a new character (which isn't in the wiki yet) and you forgot to add to characterData to accommodate for it, the character won't crash the game, but instead will just take on Stickman's attributes.
