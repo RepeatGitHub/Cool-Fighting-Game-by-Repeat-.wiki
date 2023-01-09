@@ -10,5 +10,7 @@ So, I'll give an explanation of what each attribute does.
 - knockbackplus: I'm not fully sure, but I'm pretty sure setting this above 0 will increase the knockback the character takes.
 - downspecialmove: Setting this to true will make the character's down special move, like Fatal Book's down special.
 - downspecialmaxdmg: Each frame that a character collides while doing a down special, it deals a random number between 0.1 and this number. Might break if you put the number below 0.1 or a number that doesn't round to the nearest tenth.
+- downspeciallaunch: This one determines how far up an down special sends the opponent. Lower is better, but below 0 does nearly nothing unless set to an extremely low number like -100.
 - meleeFox: This feature re-enables the Melee Fox glitch, which I turned into a feature specifically for anyone modding the game.
 - chargeAttackCheese: Pretty much, this makes it so that pressing the charge attack removes any horizontal knockback. Same as above, I left it in for y'all modders.
+- pogo: When enabled for a character, it makes said character's aerial down special do a "pogo" like Fatal Book. Inspired by Hollow Knight.
